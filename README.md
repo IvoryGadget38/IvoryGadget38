@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello there, I'm IvoryGadget38
 
-<!--
-**IvoryGadget38/IvoryGadget38** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · conversational Hebrew
 
-Here are some ideas to get you started:
+- 💬 Ask me about type systems
+- 🌱 Learning Catalan and Dutch
+- ⚡ Enjoys history and hot sauce
+- developer tooling
+- distributed systems
+- `C#`
+- `Dart`
+- `Elixir`
+- `Ruby`
+- `TypeScript, React & Node.js`
+- `Go & Docker`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Always happy to talk shop._
